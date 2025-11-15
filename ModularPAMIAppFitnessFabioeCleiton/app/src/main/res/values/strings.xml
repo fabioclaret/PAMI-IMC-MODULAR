@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Modular PAMI App Fitness Fabio e Cleiton</string>
+    <string name="internacionalizacao">dskfaj sdfkasdfasdfasdfasd</string>
+    <string name="nome">Fabio e Cleiton</string>
+    <string name="imc">IMC</string>
+    <string name="imc_desc">IMC é a sigla para Índice de Massa Corporal que serve para avaliar o peso do índividuo em relação à sua altura e assim indicar se está dentro do peso ideal, acima ou abaixo do peso desejado.\n\nPreencha os campos de peso e altura para descobrir o seu IMC</string>
+    <string name="imc_weight">Peso (KG)</string>
+    <string name="imc_height">Altura (CM)</string>
+    <string name="btn_calcular">Calcular</string>
+    "
+</resources>
